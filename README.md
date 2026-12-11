@@ -10,7 +10,7 @@ For a linear involution with k independent flags, XOR the flags into one and run
 
 **Checks (run them).**
 - `python3 check.py`: 803 random invertible L, n=1..8: every circuit is correct on all inputs and its Toffoli count equals rank(L−I).
-- `python3 exhaustive_n2.py`: breadth-first search over all 40,320 permutations of 3 wires: exact minimum for all 6 controlled 2×2 maps equals rank(L−I). The 3-bit case (16 wires-states) was not searched.
+- `python3 exhaustive_n2.py`: breadth-first search over all 40,320 permutations of 3 wires: exact minimum for all 6 controlled 2×2 maps equals rank(L−I). The 3-bit case (4 wires, 16! permutations) was not searched.
 
 Example: multiplication by x+1 modulo x^8+x^4+x^3+x+1: 8 Toffolis (24 CNOTs) versus 9 Toffolis for a PLU construction. Whether this helps depends on the price of a Toffoli against CNOTs.
 
